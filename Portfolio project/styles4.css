@@ -1,0 +1,55 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background and general layout */
+body {
+  background-color: rgb(237, 236, 236);
+  color: #222;
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  line-height: 1.8;
+  min-height: 100vh;
+  padding: 40px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+h1 {
+  color: rgb(0, 74, 173);
+  font-size: 2.2em;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Image styling */
+img {
+  display: block;
+  margin: 0 auto 30px auto;
+  border-radius: 15px;
+  background-color: white;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Paragraph text */
+p {
+  font-size: 18px;
+  max-width: 900px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px 35px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: justify;
+  color: #333;
+}
+
+/* Optional hover effect on paragraph */
+p:hover {
+  box-shadow: 0 6px 14px rgba(0, 74, 173, 0.15);
+  transition: box-shadow 0.3s ease;
+}

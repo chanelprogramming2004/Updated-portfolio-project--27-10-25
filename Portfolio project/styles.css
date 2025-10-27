@@ -1,0 +1,135 @@
+/* === Global Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === Page Styling === */
+body {
+  background-color: rgb(237, 236, 236);
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  color: #222;
+  line-height: 1.8;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* === Headers === */
+h1 {
+  font-size: 36px;
+  color: rgb(0, 74, 173);
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: rgb(0, 74, 173);
+  font-size: 22px;
+  margin: 30px 0 15px 0;
+  text-decoration: underline;
+}
+
+/* === Paragraphs === */
+p {
+  max-width: 900px;
+  margin: 0 auto 25px auto;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 20px 25px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  font-size: 18px;
+}
+
+/* === Images === */
+img {
+  display: block;
+  margin: 20px auto 25px auto;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 74, 173, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* === Videos === */
+video {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 74, 173, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* === Lists === */
+ul {
+  list-style-type: none;
+  background-color: white;
+  display: inline-block;
+  text-align: left;
+  padding: 20px 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+ul li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* === Links === */
+a {
+  color: rgb(0, 74, 173);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* === Section Containers === */
+#Intro, #Early-years, #Midwifery-journey, #cs-journey, 
+#future, #Hobbies, #fun-fact, #Goodbye, #Index {
+  margin-bottom: 60px;
+  padding: 20px;
+  background-color: #fdfdfd;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* === Hover effect for sections === */
+#Intro:hover, #Early-years:hover, #Midwifery-journey:hover, 
+#cs-journey:hover, #future:hover, #Hobbies:hover, 
+#fun-fact:hover, #Goodbye:hover, #Index:hover {
+  transform: scale(1.01);
+  transition: transform 0.3s ease;
+  border-color: rgba(0, 74, 173, 0.3);
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 16px;
+    padding: 15px 20px;
+  }
+
+  img, video {
+    width: 90%;
+    height: auto;
+  }
+
+  ul {
+    padding: 15px 20px;
+  }
+}
